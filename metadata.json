@@ -1,0 +1,6 @@
+{
+  "name": "FindMyKOL",
+  "description": "Your KOL, Your Call. Platform pencarian dan analisis influencer marketing dengan konsep Soft Lavender Glassmorphism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
